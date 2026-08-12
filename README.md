@@ -18,10 +18,10 @@ ReAct агент "cyber threat hunter" з використанням granite4.1:
 ## 4. Інструкція запуску
 1. Клонувати репозиторій: `git clone https://github.com/oliov/hw1_react_agent`.
 2. Перейти в директорію: `cd hw1_react_agent`.
-3. Встановити залежності: `python3 -m venv .venv && source .venv/bin/activate pip install -r requirements.txt`.
+3. Встановити залежності: `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`.
 4. Налаштувати Ollama endpoint: `export OLLAMA="http://10.0.2.2:11434"`.
 5. Налаштувати ключ virustotal: `export VT_KEY="asdqw1234"`.
-5. Запустити агента на тест-кейсах: `python3 tests.py`.
+5. Запустити агента на тест-кейсах: `python tests.py`.
 
 ## 5. Результати тестування
 Підсумкова таблиця за `test_results.json`:
